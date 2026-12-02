@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js"></script>
+</head>
+<body onload="addTabIndex()">
+
+  <main>
+    <h1>Interactive Nature Photo Gallery</h1>
+
+    <div id="image">
+      Hover over or tab to an image below to display here.
+    </div>
+
+    <img class="preview" alt="Misty mountain peaks at sunrise" src="https://picsum.photos/id/10/600/400" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" alt="Sunlit wooden path through a green forest" src="https://picsum.photos/id/15/600/400" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" alt="Calm blue ocean waves under a clear sky" src="https://picsum.photos/id/16/600/400" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" alt="Golden wheat field under warm afternoon light" src="https://picsum.photos/id/28/600/400" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" alt="Snow-covered mountain ridge against clouds" src="https://picsum.photos/id/29/600/400" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+
+    <img class="preview" alt="Rocky coastline meeting turquoise water" src="https://picsum.photos/id/37/600/400" onmouseover="upDate(this)" onmouseleave="undo()" onfocus="upDate(this)" onblur="undo()">
+  </main>
+
+</body>
+</html>
